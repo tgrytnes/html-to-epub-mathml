@@ -1,0 +1,124 @@
+p.caption {
+  color: #777;
+  margin-top: 10px;
+}
+p code {
+  white-space: inherit;
+}
+pre {
+  word-break: normal;
+  word-wrap: normal;
+}
+pre code {
+  white-space: inherit;
+}
+
+/* Enhanced link styling for better visibility */
+a {
+  color: #0066cc;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #551a8b;
+}
+
+/* External links - make them stand out */
+a[href^="http"]::after,
+a[href^="https://"]::after {
+  content: " 🔗";
+  font-size: 0.8em;
+}
+
+/* YouTube links - special icon */
+a[href*="youtube.com"]::after,
+a[href*="youtu.be"]::after {
+  content: " ▶️";
+  font-size: 0.8em;
+}
+
+/* Enhanced code block styling for better readability */
+
+/* R code blocks and other code snippets */
+div.sourceCode {
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  margin: 1em 0;
+  overflow: auto;
+}
+
+pre.sourceCode {
+  background-color: #f5f5f5;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Inline code */
+code {
+  background-color: #f0f0f0;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.9em;
+}
+
+/* Code within pre blocks (don't double-style) */
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border: none;
+}
+
+/* Output blocks (results from R code) */
+pre:not(.sourceCode) {
+  background-color: #fefefe;
+  border: 1px solid #e0e0e0;
+  border-left: 3px solid #4CAF50;
+  padding: 10px;
+  margin: 1em 0;
+}
+
+/* Syntax highlighting adjustments for better contrast on light background */
+code span.co { color: #5c9652; font-style: italic; } /* Comments - green */
+code span.kw { color: #8250df; font-weight: bold; } /* Keywords - purple */
+code span.dv { color: #0550ae; } /* Decimal values - blue */
+code span.st { color: #a31515; } /* Strings - red */
+code span.fu { color: #795e26; } /* Functions - brown */
+code span.op { color: #393a34; } /* Operators */
+code span.sc { color: #e3116c; } /* Special characters - pink */
+
+/* Dark mode support (if e-reader supports it) */
+@media (prefers-color-scheme: dark) {
+  div.sourceCode {
+    background-color: #2d2d2d;
+    border-color: #444;
+  }
+
+  pre.sourceCode {
+    background-color: #2d2d2d;
+  }
+
+  code {
+    background-color: #3a3a3a;
+    color: #e0e0e0;
+  }
+
+  pre:not(.sourceCode) {
+    background-color: #1e1e1e;
+    border-color: #444;
+    border-left-color: #66bb6a;
+    color: #e0e0e0;
+  }
+
+  /* Dark mode syntax highlighting */
+  code span.co { color: #6a9955; } /* Comments */
+  code span.kw { color: #c586c0; } /* Keywords */
+  code span.dv { color: #b5cea8; } /* Decimal values */
+  code span.st { color: #ce9178; } /* Strings */
+  code span.fu { color: #dcdcaa; } /* Functions */
+  code span.op { color: #d4d4d4; } /* Operators */
+  code span.sc { color: #d16969; } /* Special characters */
+}

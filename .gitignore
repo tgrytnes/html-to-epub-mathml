@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Conversion output
+temp_converted/
+*.epub
+epub_extracted/
+
+# HTML source files
+*.html
+
+# Images (usually from source book)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
